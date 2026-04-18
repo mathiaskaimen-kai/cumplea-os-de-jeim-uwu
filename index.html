@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fondo">
+
+<div class="fondo"></div>
+<div class="fondo-blur"></div>
+<div class="fondo"></div>
+
+<div class="overlay"></div>
+
+<div class="emojis">
+  <span>🎂</span><span>🍰</span><span>🧁</span><span>🍩</span><span>🍪</span><span>🍫</span><span>🍬</span><span>🍭</span>
+
+  <span>🎉</span><span>🎊</span><span>🎈</span><span>🎁</span><span>🪅</span><span>🥳</span><span>🎇</span><span>🎆</span>
+
+  <span>🕯️</span><span>🕯️</span>
+
+  <span>🍾</span><span>🥂</span><span>🍷</span><span>🍹</span><span>🧃</span><span>🥤</span>
+
+  <span>🎶</span><span>🎵</span><span>💃</span><span>🕺</span>
+
+  <span>💖</span><span>💕</span><span>💓</span><span>💗</span><span>💘</span><span>💝</span><span>💞</span><span>💟</span>
+
+  <span>✨</span><span>🌟</span><span>⭐</span><span>💫</span>
+
+  <span>🌸</span><span>🌺</span><span>🌷</span><span>🌹</span><span>🪷</span>
+</div>
+<script>
+function verificarPIN() {
+    const pin = document.getElementById("pin").value;
+
+    if (pin === "1928") { // 👉 cambia esto por tu código real
+        window.location.href = "nombres.html";
+    } else {
+        alert("Código incorrecto 💔");
+    }
+}
+</script>
+
+<div class="contenedor">
+
+    <h1>💖Eres increíble 💖</h1>
+    <p class="sub">✨ Te mereces el mundo entero ✨</p>
+
+    <p class="indicacion">🍀 Ingresa el código que encontraste 🍀</p>
+
+    <input type="password" id="pin" placeholder="****">
+
+    <button onclick="verificarPIN()">Descubrir 💌</button>
+
+</div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

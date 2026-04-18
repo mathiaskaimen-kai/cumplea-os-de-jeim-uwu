@@ -1,0 +1,729 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    
+
+    text-align: center;
+    color:#1a1a1a; ;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    background: pink;
+    cursor: pointer;
+}
+
+/* 🖼️ FONDO */
+.fondo-blur {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(jeimcita.jpeg) center/cover no-repeat;
+    filter: blur(20px) brightness(0.7);
+    z-index: -3;
+
+}
+.fondo {
+    transition: transform 10s ease;
+}
+
+.fondo:hover {
+    transform: scale(1.02);
+}
+.fondo {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(jeimcita.jpeg) center/contain no-repeat;
+    z-index: -2;
+}
+/* 💖 OVERLAY ROSITA COQUETTE */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 182, 193, 0.25); /* rosita suave */
+   
+    z-index: -1;
+}
+
+
+
+
+
+
+
+/* ✨ EMOJIS */
+.emojis {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* cada emoji */
+.emojis span {
+    position: absolute;
+
+    bottom: -60px;
+    font-size: 22px;
+    opacity: 0.85;
+
+    animation: subir linear infinite;
+}
+@keyframes subir {
+    0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-50vh) translateX(15px);
+    }
+
+    80% {
+        transform: translateY(-90vh) translateX(-15px);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-120vh) translateX(0);
+        opacity: 0;
+    }
+}
+
+
+
+.emojis span:nth-child(1) { animation-delay: 0s; }
+.emojis span:nth-child(2) { animation-delay: 1s; }
+.emojis span:nth-child(3) { animation-delay: 2s; }
+.emojis span:nth-child(4) { animation-delay: 3s; }
+.emojis span:nth-child(5) { animation-delay: 4s; }
+.emojis span:nth-child(6) { animation-delay: 5s; }
+.emojis span:nth-child(7) { animation-delay: 6s; }
+.emojis span:nth-child(8) { animation-delay: 7s; }
+.emojis span:nth-child(9) { animation-delay: 8s; }
+.emojis span:nth-child(10) { animation-delay: 9s; }
+
+/* se repite automático */
+.emojis span:nth-child(n) {
+    animation-duration: 10s;
+}
+
+
+.emojis span:nth-child(odd) {
+    left: 10%;
+}
+.emojis span:nth-child(even) {
+    left: 80%;
+}
+.emojis span:nth-child(3n) {
+    left: 30%;
+}
+.emojis span:nth-child(4n) {
+    left: 60%;
+}
+.emojis span:nth-child(5n) {
+    left: 50%;
+}
+.emojis span:nth-child(6n) {
+    left: 20%;
+}
+.emojis span:nth-child(7n) {
+    left: 70%;
+}
+.emojis span:nth-child(8n) {
+    left: 35%;
+}.emojis span:nth-child(9n) {
+    left: 28%;
+}.emojis span:nth-child(10n) {
+    left: 45%;
+}.emojis span:nth-child(11n) {
+    left: 60%;
+}.emojis span:nth-child(12n) {
+    left: 15%;
+}
+
+
+/* tamaños distintos */
+.emojis span:nth-child(2n) {
+    font-size: 18px;
+}
+.emojis span:nth-child(3n) {
+    font-size: 24px;
+}
+.emojis span:nth-child(5n) {
+    font-size: 28px;
+}
+
+/* velocidades distintas */
+.emojis span:nth-child(1n) {
+    animation-duration: 12s;
+}
+.emojis span:nth-child(2n) {
+    animation-duration: 9s;
+}
+.emojis span:nth-child(3n) {
+    animation-duration: 15s;
+}
+.emojis span:nth-child(4n) {
+    animation-duration: 11s;
+}
+.emojis span:nth-child(5n) {
+    animation-duration: 13s;
+}
+.emojis span:nth-child(6n) {
+    animation-duration: 8s;
+}.emojis span:nth-child(7n) {
+    animation-duration: 10s;
+}.emojis span:nth-child(8n) {
+    animation-duration: 12s;
+}.emojis span:nth-child(9n) {
+    animation-duration: 14s;
+}.emojis span:nth-child(10n) {
+    animation-duration: 16s;
+}.emojis span:nth-child(11n) {
+    animation-duration: 17s;
+}.emojis span:nth-child(12n) {
+    animation-duration: 18s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*nombres.html*/
+.nombres {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(picnic\ mc.jpeg) center/contain no-repeat;
+    z-index: -2;
+
+}
+
+/* CONTENEDOR */
+.contenedor {
+    text-align: center;
+}
+
+/* TÍTULO */
+h1 {
+    margin-bottom: 30px;
+}
+
+/* LISTA */
+.lista {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    max-height: 60vh; 
+    overflow-y: auto;
+    padding: 10px;
+}
+
+/* BOTONES/NOMBRES */
+.lista a {
+    text-decoration: none;
+    background: #f8a5c2;
+    padding: 12px 30px;
+    border-radius: 20px;
+    color: black;
+    transition: 0.3s;
+}
+
+.lista a:hover {
+    transform: scale(1.1);
+    background: #ff8fb1;
+}
+
+
+
+
+.texto {
+    max-width: 600px;   
+    width: 100%;
+
+    text-align: center; 
+    
+    line-height: 1.6;   
+    font-size: 18px;
+
+    margin-top: 20px;
+    color: #1a1a1a;
+}
+
+/*NOMBRES*/
+.nombres {
+    width: 80%;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+
+    background-image: url(picnic\ mc.jpeg);
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+
+
+body {
+    overflow-y: auto;
+}
+
+
+/*noel*/
+.fondonoel {
+     position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(noel.jpeg) center/cover no-repeat;
+    
+    z-index: -3;
+    
+}
+
+
+/*CJ*/
+.fondocj {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(CJ.jpeg) center/cover no-repeat;
+   
+    z-index: -3;
+    
+}
+.carta-img {
+    max-width: 90%;
+    max-height: 70vh;
+
+    border-radius: 15px;
+
+    object-fit: contain; /* 👈 CLAVE */
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/*MELIWI*/
+.fondomeli {
+     position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(meli.jpeg) center/cover no-repeat;
+    filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+/*ISADORA*/
+.fondoisa {
+     position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(isadora.jpeg) center/cover no-repeat;
+   
+    z-index: -3;
+}
+
+
+
+
+
+/*CARLOS18*/
+.carlos18{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(carlos.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*bhoter*/
+.fondobho {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(bho.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+
+
+/*mai*/
+.fondomai {
+     position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(mai.jpeg) center/cover no-repeat;
+    filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*chapita*/
+.fondomai {
+     position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(cha.jpeg) center/cover no-repeat;
+    filter: blur(5px) brightness(0.7);
+    z-index: -3;
+
+}
+
+
+
+
+
+/*vio*/
+.fondovio {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(viol.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*violet*/
+.fondovio {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(viol.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*rubem*/
+.fondoruben {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(ru.jpeg) center/cover no-repeat;
+     
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*hermes*/
+.fondohermes {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(hermes.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+/*tati*/
+.fondotati {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(tati.jpeg) center/cover no-repeat;
+     filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+/*jen taquito*/
+.fondojen {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(jen.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+/*valen*/
+.fondovalen {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(valen.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*lizz*/
+.fondoliz {
+   position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url(lizz.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+/*dani*/
+.fondodani {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(dani.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+.fondosofi {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(sof.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+/*jd*/
+.fondojd {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(JD.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+/*macaby*/
+.fondomacaby {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(maca.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*noel*/
+.fondoaron {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(aron.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+/*noel*/
+.fondoyu {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(yuuri.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+/*noel*/
+.fondocharlotte {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(char.jpeg) center/cover no-repeat;
+  
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+
+
+/*noel*/
+.fondokai {
+   position: fixed;
+    width: 99%;
+    height: 99%;
+    background: url(kai.jpeg) center/cover no-repeat;
+   filter: blur(5px) brightness(0.7);
+    z-index: -3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
